@@ -70,7 +70,7 @@ const features = [
   },
 ];
 
-const containerVariants = {
+const containerVariants: any = {
   hidden: {},
   visible: {
     transition: {
@@ -79,7 +79,7 @@ const containerVariants = {
   },
 };
 
-const cardVariants = {
+const cardVariants: any = {
   hidden: { opacity: 0, y: 40 },
   visible: {
     opacity: 1,
